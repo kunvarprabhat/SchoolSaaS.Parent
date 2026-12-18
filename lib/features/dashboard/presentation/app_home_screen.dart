@@ -62,6 +62,55 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
       primaryField: 'routeName',
       secondaryFields: ['startPoint', 'endPoint'],
     ),
+    CrudModuleConfig(
+      title: 'Fee Receipts',
+      endpoint: ApiEndpoints.feeReceipts,
+      icon: Icons.receipt_long_rounded,
+      primaryField: 'receiptNumber',
+      secondaryFields: ['studentName', 'amount', 'paymentDate'],
+    ),
+    CrudModuleConfig(
+      title: 'Homework',
+      endpoint: ApiEndpoints.assignments,
+      icon: Icons.assignment_rounded,
+      primaryField: 'title',
+      secondaryFields: ['subjectName', 'dueDate', 'status'],
+    ),
+    CrudModuleConfig(
+      title: 'Timetable',
+      endpoint: '/api/Timetable',
+      icon: Icons.schedule_rounded,
+      primaryField: 'subjectName',
+      secondaryFields: ['className', 'dayOfWeek', 'startTime'],
+    ),
+    CrudModuleConfig(
+      title: 'Library Books',
+      endpoint: '/api/Library/Issues',
+      icon: Icons.menu_book_rounded,
+      primaryField: 'bookTitle',
+      secondaryFields: ['studentName', 'dueDate', 'status'],
+    ),
+    CrudModuleConfig(
+      title: 'Bus Boarding',
+      endpoint: '/api/Transport/Rfid/Logs',
+      icon: Icons.nfc_rounded,
+      primaryField: 'studentName',
+      secondaryFields: ['rfidTag', 'scanType', 'scanTime'],
+    ),
+    CrudModuleConfig(
+      title: 'School Events',
+      endpoint: '/api/SchoolEventsAwards/GetEvents',
+      icon: Icons.celebration_rounded,
+      primaryField: 'eventName',
+      secondaryFields: ['eventDate', 'venue', 'status'],
+    ),
+    CrudModuleConfig(
+      title: 'Certificates',
+      endpoint: '/api/DigitalCertificateVault/GetAll',
+      icon: Icons.workspace_premium_rounded,
+      primaryField: 'certificateType',
+      secondaryFields: ['studentName', 'issuedDate', 'status'],
+    ),
   ];
 
   void _openModule(int index) {

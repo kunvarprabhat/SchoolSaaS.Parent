@@ -77,6 +77,13 @@ class AppDashboardScreen extends ConsumerWidget {
         ModuleTile(title: 'Teacher Chat', subtitle: 'Notices & communication', icon: Icons.forum_rounded, color: brandColor, onTap: () => onOpenModule(3)),
         ModuleTile(title: 'Notifications', subtitle: 'Alerts & circulars', icon: Icons.notifications_active_rounded, color: brandColor, onTap: () => onOpenModule(4)),
         ModuleTile(title: 'Transport', subtitle: 'Live bus route tracking', icon: Icons.directions_bus_rounded, color: brandColor, onTap: () => onOpenModule(5)),
+        ModuleTile(title: 'Fee Receipts', subtitle: 'Downloadable payment receipts', icon: Icons.receipt_long_rounded, color: brandColor, onTap: () => onOpenModule(6)),
+        ModuleTile(title: 'Homework', subtitle: 'Class assignments & due dates', icon: Icons.assignment_rounded, color: brandColor, onTap: () => onOpenModule(7)),
+        ModuleTile(title: 'Timetable', subtitle: 'Daily class schedule', icon: Icons.schedule_rounded, color: brandColor, onTap: () => onOpenModule(8)),
+        ModuleTile(title: 'Library Books', subtitle: 'Issued books & due dates', icon: Icons.menu_book_rounded, color: brandColor, onTap: () => onOpenModule(9)),
+        ModuleTile(title: 'Bus Boarding', subtitle: 'RFID pickup & drop logs', icon: Icons.nfc_rounded, color: brandColor, onTap: () => onOpenModule(10)),
+        ModuleTile(title: 'School Events', subtitle: 'Upcoming events & awards', icon: Icons.celebration_rounded, color: brandColor, onTap: () => onOpenModule(11)),
+        ModuleTile(title: 'Certificates', subtitle: 'Verified digital certificates', icon: Icons.workspace_premium_rounded, color: brandColor, onTap: () => onOpenModule(12)),
       ],
     );
   }
